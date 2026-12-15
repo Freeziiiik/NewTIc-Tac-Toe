@@ -10,7 +10,7 @@ public:
     void reset();
 
     bool isEmpty() const;
-    bool isEmptyCeil(int row, int col) const;
+    bool isEmptyCell(int row, int col) const;
     void placeType(int row, int col, int type);
     int  at(int row, int col) const { return grid_[row][col]; }
 
