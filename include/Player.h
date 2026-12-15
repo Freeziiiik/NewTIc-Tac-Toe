@@ -5,7 +5,7 @@ class Board;
 
 class Player {
 public:
-    explicit Player(int mark);
+    explicit Player(int type);
     virtual ~Player() = default;
     int getType() const;
     virtual Move makeMove(const Board& board) = 0;
