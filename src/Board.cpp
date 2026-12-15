@@ -17,7 +17,7 @@ bool Board::isEmpty() const {
     return true;
 }
 
-bool Board::isEmptyCeil(int row, int col) const {
+bool Board::isEmptyCell(int row, int col) const {
     return row >= 0 && row < SIZE && col >= 0 && col < SIZE
            && grid_[row][col] == EMPTY;
 }
