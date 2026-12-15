@@ -2,7 +2,7 @@
 #include "Board.h"
 #include <cstdlib>
 
-AIPlayer::AIPlayer(int mark) : Player(mark) {}
+AIPlayer::AIPlayer(int type) : Player(type) {}
 
 Move AIPlayer::makeMove(const Board& board) {
     const int N   = Board::SIZE;
